@@ -1,6 +1,6 @@
 # 1. Introdução
 
-#1.1 Propósito
+# 1.1 Propósito
 
 Este documento tem como finalidade estabelecer os requisitos, tanto funcionais quanto não funcionais, para a criação do Sistema de Gestão de Eventos. Este sistema busca simplificar a organização e administração de eventos de diversos tipos, além de possuir controle de lista de convidados
 
@@ -55,6 +55,6 @@ A segurança das informações dos eventos e dos convidados deve ser priorizada,
 # 3.4 Portabilidade
 O sistema deve ser compatível com diversos dispositivos, incluindo tablets, smartphones e computadores.
 
-4. Conclusão
+# 4. Conclusão
 
 Este documento de requisitos estabelece as bases para o desenvolvimento do Sistema de Gestão de Eventos, assegurando que todas as funcionalidades e características desejadas sejam implementadas conforme as expectativas. 
