@@ -1,5 +1,10 @@
 # 1. Introdução
 
+Este documento tem o propósito de definir os requisitos essenciais para o desenvolvimento do Sistema Gerenciador de Eventos. O sistema em questão visa atender às demandas crescentes de organização e gestão de eventos de diversas naturezas, oferecendo uma solução abrangente e eficiente.
+
+O escopo deste projeto engloba desde o cadastro de eventos até o controle de recursos e comunicação com os convidados. Com isso, busca-se simplificar e aprimorar a experiência de planejar e executar eventos, independentemente de sua complexidade ou magnitude.
+
+A partir deste ponto, detalharemos os requisitos funcionais e não funcionais que nortearão o desenvolvimento do Sistema Gerenciador de Eventos, assegurando sua usabilidade, desempenho, segurança e portabilidade. A colaboração contínua e o envolvimento dos stakeholders serão cruciais para o sucesso deste empreendimento.
 # 1.1 Propósito
 
 Este documento tem como finalidade estabelecer os requisitos, tanto funcionais quanto não funcionais, para a criação do Sistema de Gestão de Eventos. Este sistema busca simplificar a organização e administração de eventos de diversos tipos, além de possuir controle de lista de convidados
